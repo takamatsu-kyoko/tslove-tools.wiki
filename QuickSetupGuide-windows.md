@@ -1,0 +1,175 @@
+# QuickSetupGuide - windows
+
+このドキュメントでは windows10 において pythonをインストールしてからツールを実行するまでの流れを示します。
+
+詳細な説明は行わず最短でツールの実行ができるような手順となっています。各操作の内容について詳細をお知りになりたい場合は他の資料をあたってください。
+
+説明の内容や画面は2020年5月頃にwindows10 home(64bit ver.1909)で実行したものに基づきます。時期やバージョンによっては内容と異なる場合もあるので、その場合は適宜読み替えてください。
+
+文章中の \(バックスラッシュ) は 円記号に読み替えてください。
+
+## windowsのアーキテクチャ(64bit・32bit)の確認
+
+pythonのインストーラーが64bit用と32bit用で別のもとが用意されているため、事前にwindowsのシステムの種類を確認します。
+
+### 1. 設定アプリを起動します
+
+`Winキー`を押してメニューを表示し、歯車のアイコンをクリックして設定アプリを起動します。
+
+![設定アプリの起動](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/lookup-arch-01.png)
+
+### 2. システムを選択します
+
+設定アプリのシステムメニューを選択します。
+
+![システムメニューの選択](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/lookup-arch-02.png)
+
+### 3. バージョン情報を選択します
+
+左側のメニューからバージョン情報を選択します。
+
+![バージョン情報の選択](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/lookup-arch-03.png)
+
+### 4. システムの種類を確認します
+
+デバイスの仕様セクションのシステムの種類に書かれている内容を確認します。
+
+- 64bitの場合
+  - 64 ビット オペレーティングシステムと記載されています
+- 32bitの場合
+  - 32 ビット オペレーティングシステムと記載されています (多分)
+
+以下の画面は64bitの場合の画面の例です。
+
+![システムの種類](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/lookup-arch-04.png)
+
+## Python のインストール
+
+### 1. インストーラをダウンロードします
+
+https://python.org/downloads/release/python-383/ を開きます。ページを進めるとFilesのセクションがあります。
+
+インストーラーは64bit用と32bit用で別なので、先程確認したwindowsのシステムの種類に対応したインストーラーを選択します。
+
+- 64bitの場合
+  - Windows x86-64 web-based installer を選択します
+- 32bitの場合
+  - Windows x86 web-based installer を選択します
+
+![Files](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/install-python-02.png)
+
+ダウンロードしたインストーラーはそのまま実行してください。
+
+![インストーラーの実行](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/install-python-03.png)
+
+### 2. インストーラーの実行
+
+インストーラーを実行すると以下の画面が表示されます。
+
+画面下部の２つのチェックボックスのうち Add Python 3.8 to PATH のチェックボックスにチェックします。(Install launcher for all users (recommended) はどちらでよいですが、この手順書では外します)
+
+チェックボックスの変更が終わったら Install Now の部分をクリックしてインストールを開始します。
+
+![インストーラーの起動](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/install-python-04.png)
+
+インストールが始まると以下のような画面で進捗を確認できます。
+
+![インストーラーの進捗](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/install-python-05.png)
+
+インストールが終わると以下のような画面が表示されるので、closeボタンを押してインストーラーを終了します。
+
+![インストーラーの進捗](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/install-python-06.png)
+
+## ツールのインストール
+
+### 1. コマンドプロンプトの起動
+
+`Winキー`と`r`を同時に押してファイル名を指定して実行を開きます。名前欄に **cmd** と入力してOKボタンを押します。
+
+![ファイル名を指定して実行](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/launch-shell-01.png)
+
+コマンドプロンプトが起動します。
+
+![コマンドプロンプト](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/launch-shell-02.png)
+
+コマンド入力行の先頭は環境によっておそらく異なります。Windows10の場合は C:\Users\_ユーザ名_>となっていると思います。
+
+### 2. 仮想環境の作成と有効化
+
+コマンドプロンプトで **python -m venv tslove-tools** と入力してEnterを押します。(以降Enterを押しますは省略します)
+この操作でtslove-tools用の仮想環境が作成されます。
+
+![仮想環境の作成](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/install-tool-01.png)
+
+つづいて **tslove-tools\Scripts\activate.bat** と入力します。この操作で仮想環境が有効化されます。
+
+![仮想環境の有効化](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/install-tool-02.png)
+
+仮想環境が有効になるとコマンド入力行の先頭に(tslove-tools)が追加されて表示されるようになります。
+
+![仮想環境](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/install-tool-03.png)
+
+### 3. ツールのインストール
+
+まず最初にツールパッケージのURLを調べます。 https://github.com/takamatsu-kyoko/tslove-tools/releases を開いて最新のリリースのパッケージファイル tslove-tools-X.X.X.tar.gz のファイルを見つけます。
+
+![パッケージファイル](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/install-tool-04.png)
+
+パッケージファイルのリンクで右クリックをしてリンクのコピーを選択します。
+
+![リンクのコピー](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/install-tool-05.png)
+
+コマンドプロンプトへ戻り pip install _パッケージのリンク_ を入力します。マウスの右ボタンを押すと先程コピーしたリンクが貼り付けられるので便利です。
+
+2020年5月15日現在だと **pip install https://github.com/takamatsu-kyoko/tslove-tools/releases/download/v0.3.1/tslove-tools-0.3.1.tar.gz** となるので、こちらをコピーしても良いです。
+
+![ツールのインストール](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/install-tool-06.png)
+
+## ツールの実行
+
+コマンドプロンプトで **diarydump -o Documents\tslove-diary** と入力します。Documents\tslove-diaryはファイルの出力先です。
+環境によって読み替えが必要ですが、windows10でコマンド入力業の先頭が C:\Users\_ユーザ名_> の場合はおそらくこの指定で大丈夫です。
+
+![ツールの実行1](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/dump-diary-01.png)
+
+ツールを実行するとT's Love のユーザ名とパスワードを求められるので入力してください。
+
+![ツールの実行2](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/dump-diary-02.png)
+
+ログインに成功すると日記のダウンロードが始まります。
+
+![ツールの実行3](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/dump-diary-03.png)
+
+サーバの負荷を考慮し日記のダウンロードは一定間隔を開けているので時間がかかりますが、終了すると done. と表示されてコマンド入力行が再び表示されます。
+
+![ツールの実行4](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/dump-diary-04.png)
+
+Windows10の環境でファイルの出力先に Documents\tslove-diary を指定していた場合、ダウンロードしたファイルはドキュメントフォルダの中のtslove-diaryフォルダの中にあります。
+
+![ファイルの出力](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/dump-diary-05.png)
+
+tslove-diaryフォルダの中の数字のファイルが日記のファイル index ファイルが一覧のファイルです。
+
+tslove-diaryフォルダの中にあるimagesフォルダの中に画像がダウンロードされています。
+
+## おしまい
+
+お疲れ様でした。Pythonのインストールからツールの実行までの手順は以上です。
+
+### 後日もう一度実行したい場合
+
+pythonとツールのインストールや仮想環境の作成は一度行えば次回以降は不要となります。後日改めてツールを実行したい場合の手順は以下のとおりです。
+
+1. コマンドプロンプトの起動
+    1. `Winキー` + `r` を押してファイル名を指定して実行を起動する
+    2. **cmd**と入力してOKボタンを押しコマンドプロンプトを起動する
+2. 仮想環境の有効化
+    1. コマンドプロンプトで **tslove-tools\Scripts\activate.bat** と入力
+3. ツールの実行
+    1. コマンドプロンプトで **diarydump -o Documents\tslove-diary** と入力
+
+tslove-tools の version 0.3.1 には再実行した際に一覧ファイル(index)を上書きしてしまうという不具合があります。支障がある場合は出力先のフォルダを退避(移動や名前の変更)してから実行してください。この不具合は 0.4.X以降で修正される予定です。
+
+### コマンドラインオプション等の詳細
+
+ツールの実行方法に関するドキュメントは[こちら](https://github.com/takamatsu-kyoko/tslove-tools/blob/master/doc/diarydump.rst)にもありますので参照してください。
