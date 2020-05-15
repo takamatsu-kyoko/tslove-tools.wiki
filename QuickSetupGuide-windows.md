@@ -8,7 +8,17 @@
 
 文章中の \(バックスラッシュ) は 円記号に読み替えてください。
 
-## windowsのアーキテクチャ(64bit・32bit)の確認
+手順の概要は以下のとおりです。
+1. windowsの種類を確認
+2. Pythonのインストール
+    1. サイトからダウンロード
+    2. インストール
+3. ツールのインストール
+4. ツールの実行
+
+## 1. windowsの種類(64bit版か32bit版)の確認
+
+最近のwindowsには64bit版と32bit版が存在します。
 
 pythonのインストーラーが64bit用と32bit用で別のもとが用意されているため、事前にwindowsのシステムの種類を確認します。
 
@@ -43,7 +53,7 @@ pythonのインストーラーが64bit用と32bit用で別のもとが用意さ�
 
 ![システムの種類](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/lookup-arch-04.png)
 
-## Python のインストール
+## 2. Python のインストール
 
 ### 1. インストーラをダウンロードします
 
@@ -72,15 +82,11 @@ https://python.org/downloads/release/python-383/ を開きます。ページを�
 
 ![インストーラーの起動](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/install-python-04.png)
 
-インストールが始まると以下のような画面で進捗を確認できます。
-
-![インストーラーの進捗](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/install-python-05.png)
-
 インストールが終わると以下のような画面が表示されるので、closeボタンを押してインストーラーを終了します。
 
 ![インストーラーの進捗](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/install-python-06.png)
 
-## ツールのインストール
+## 3. ツールのインストール
 
 ### 1. コマンドプロンプトの起動
 
@@ -96,8 +102,9 @@ https://python.org/downloads/release/python-383/ を開きます。ページを�
 
 ### 2. 仮想環境の作成と有効化
 
-コマンドプロンプトで **python -m venv tslove-tools** と入力してEnterを押します。(以降Enterを押しますは省略します)
-この操作でtslove-tools用の仮想環境が作成されます。
+コマンドプロンプトで **python -m venv tslove-tools** と入力してEnterを押します。この操作でtslove-tools用の仮想環境が作成されます。
+
+(以降「入力してEnterを押します」は「入力します」と表記します)
 
 ![仮想環境の作成](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/install-tool-01.png)
 
@@ -111,21 +118,16 @@ https://python.org/downloads/release/python-383/ を開きます。ページを�
 
 ### 3. ツールのインストール
 
-まず最初にツールパッケージのURLを調べます。 https://github.com/takamatsu-kyoko/tslove-tools/releases を開いて最新のリリースのパッケージファイル tslove-tools-X.X.X.tar.gz のファイルを見つけます。
-
-![パッケージファイル](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/install-tool-04.png)
-
-パッケージファイルのリンクで右クリックをしてリンクのコピーを選択します。
-
-![リンクのコピー](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/install-tool-05.png)
-
-コマンドプロンプトへ戻り pip install _パッケージのリンク_ を入力します。マウスの右ボタンを押すと先程コピーしたリンクが貼り付けられるので便利です。
-
-2020年5月15日現在だと **pip install https://github.com/takamatsu-kyoko/tslove-tools/releases/download/v0.3.1/tslove-tools-0.3.1.tar.gz** となるので、こちらをコピーしても良いです。
+**pip install https://github.com/takamatsu-kyoko/tslove-tools/releases/download/v0.3.1/tslove-tools-0.3.1.tar.gz** と入力します。
 
 ![ツールのインストール](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/install-tool-06.png)
 
-## ツールの実行
+URLに含まれる0.3.1はtslove-toolsのバージョン番号です。2020年5月15日現在最新版は0.3.1です。最新のリリースについては https://github.com/takamatsu-kyoko/tslove-tools/releases を確認して読み替えてください。
+
+![パッケージファイル](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/install-tool-04.png)
+
+
+## 4. ツールの実行
 
 コマンドプロンプトで **diarydump -o Documents\tslove-diary** と入力します。Documents\tslove-diaryはファイルの出力先です。
 環境によって読み替えが必要ですが、windows10でコマンド入力業の先頭が C:\Users\_ユーザ名_> の場合はおそらくこの指定で大丈夫です。
