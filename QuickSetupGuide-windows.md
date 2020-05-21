@@ -116,6 +116,8 @@ https://python.org/downloads/release/python-383/ を開きます。ページを�
 
 ![仮想環境](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/install-tool-03.png)
 
+もしactivate.batを実行しようとした際に「指定されたパスが見つかりません」と表示されて仮想環境の有効化に失敗する場合は、仮想環境作成時のコマンドをpythonからpyに変更して**py -m venv tslove-tools** のように入力してみてください。
+
 ### 3. ツールのインストール
 
 **pip install https://github.com/takamatsu-kyoko/tslove-tools/releases/download/v0.3.1/tslove-tools-0.3.1.tar.gz** と入力します。
