@@ -128,6 +128,8 @@ URLに含まれる0.3.1はtslove-toolsのバージョン番号です。2020年5�
 
 ![パッケージファイル](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/install-tool-04.png)
 
+pipのバージョンが最新ではないという警告メッセージ(WARNING: You are using pip version XX.X.X , however version YY.Y.Y is available.) が表示されることがあります。最初からインストールされているバージョンのpipでもツールのインストールには支障はないのでこのまま手順を進めてください。
+
 
 ## 4. ツールの実行
 
