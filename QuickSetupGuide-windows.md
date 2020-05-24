@@ -98,7 +98,7 @@ https://python.org/downloads/release/python-383/ を開きます。ページを�
 
 ![コマンドプロンプト](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/launch-shell-02.png)
 
-コマンド入力行の先頭は環境によっておそらく異なります。Windows10の場合は C:\Users\_ユーザ名_>となっていると思います。
+コマンド入力行の先頭は環境によっておそらく異なります。Windows10の場合は C:\Users\ユーザ名>となっていると思います。(ユーザ名の箇所は実際のwindowsのユーザ名になります)
 
 ### 2. 仮想環境の作成と有効化
 
@@ -134,7 +134,14 @@ pipのバージョンが最新ではないという警告メッセージ(WARNING
 ## 4. ツールの実行
 
 コマンドプロンプトで **diarydump -o Documents\tslove-diary** と入力します。Documents\tslove-diaryはファイルの出力先です。
-環境によって読み替えが必要ですが、windows10でコマンド入力業の先頭が C:\Users\_ユーザ名_> の場合はおそらくこの指定で大丈夫です。
+環境によって読み替えが必要ですが、windows10でコマンド入力行の先頭が C:\Users\ユーザ名> でユーザ名がアルファベットの場合はおそらくこの指定で大丈夫です。
+
+もし、windowsのユーザ名に日本語等アルファベット以外の文字を使用しいてコマンド入力行にアルファベット以外の文字が含まれる場合は diarydump を python -m tslove.diarydmp もしくは py -m tslove.diarydmp に読み替えてください。
+
+- **python -m  tslove.diarydump -o Documents\tslove-diary**
+  - 仮想環境の作成を python -m venv tslove-tools で行った場合
+- **py -m  tslove.diarydump -o Documents\tslove-diary**
+  - 仮想環境の作成を py -m venv tslove-tools で行った場合
 
 ![ツールの実行1](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/dump-diary-01.png)
 
