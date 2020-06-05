@@ -120,11 +120,12 @@ https://python.org/downloads/release/python-383/ を開きます。ページを�
 
 ### 3. ツールのインストール
 
-**pip install https://github.com/takamatsu-kyoko/tslove-tools/releases/download/v0.3.1/tslove-tools-0.3.1.tar.gz** と入力します。
-
 ![ツールのインストール](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/install-tool-06.png)
 
-URLに含まれる0.3.1はtslove-toolsのバージョン番号です。2020年5月15日現在最新版は0.3.1です。最新のリリースについては https://github.com/takamatsu-kyoko/tslove-tools/releases を確認して読み替えてください。
+**pip install https://github.com/takamatsu-kyoko/tslove-tools/releases/download/v0.3.1/tslove-tools-0.3.2.tar.gz** と入力します。
+
+
+URLに含まれる0.3.2はtslove-toolsのバージョン番号です。2020年6月5日現在最新版は0.3.2です。最新のリリースについては https://github.com/takamatsu-kyoko/tslove-tools/releases を確認して読み替えてください。
 
 ![パッケージファイル](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/install-tool-04.png)
 
@@ -181,7 +182,7 @@ pythonとツールのインストールや仮想環境の作成は一度行え�
 3. ツールの実行
     1. コマンドプロンプトで **diarydump -o Documents\tslove-diary** と入力
 
-tslove-tools の version 0.3.1 には再実行した際に一覧ファイル(index)を上書きしてしまうという不具合があります。支障がある場合は出力先のフォルダを退避(移動や名前の変更)してから実行してください。この不具合は 0.4.X以降で修正される予定です。
+tslove-tools の version 0.3.2 には再実行した際に一覧ファイル(index)を上書きしてしまうという不具合があります。支障がある場合は出力先のフォルダを退避(移動や名前の変更)してから実行してください。この不具合は 0.4.X以降で修正される予定です。
 
 ### コマンドラインオプション等の詳細
 
