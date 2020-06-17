@@ -122,7 +122,7 @@ https://python.org/downloads/release/python-383/ を開きます。ページを�
 
 ![ツールのインストール](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/install-tool-06.png)
 
-**pip install https://github.com/takamatsu-kyoko/tslove-tools/releases/download/v0.3.1/tslove-tools-0.3.2.tar.gz** と入力します。
+**pip install https://github.com/takamatsu-kyoko/tslove-tools/releases/download/v0.3.1/tslove-tools-0.3.2.tar.gz** と入力します。(画像とは異なるのでご注意ください)
 
 
 URLに含まれる0.3.2はtslove-toolsのバージョン番号です。2020年6月5日現在最新版は0.3.2です。最新のリリースについては https://github.com/takamatsu-kyoko/tslove-tools/releases を確認して読み替えてください。
@@ -147,6 +147,8 @@ pipのバージョンが最新ではないという警告メッセージ(WARNING
 ![ツールの実行1](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/dump-diary-01.png)
 
 ツールを実行するとT's Love のユーザ名とパスワードを求められるので入力してください。
+
+パスワードはのぞき見防止のため入力した文字が表示されないようになっています。
 
 ![ツールの実行2](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/dump-diary-02.png)
 
