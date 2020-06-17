@@ -122,10 +122,10 @@ https://python.org/downloads/release/python-383/ を開きます。ページを�
 
 ![ツールのインストール](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/install-tool-06.png)
 
-**pip install https://github.com/takamatsu-kyoko/tslove-tools/releases/download/v0.3.2/tslove-tools-0.3.2.tar.gz** と入力します。(画像とは異なるのでご注意ください)
+**pip install https://github.com/takamatsu-kyoko/tslove-tools/releases/download/vX.X.X/tslove-tools-X.X.X.tar.gz** と入力します。(このままコピーしても動かないのでご注意ください。続きをお読みください)
 
 
-URLに含まれる0.3.2はtslove-toolsのバージョン番号です。2020年6月5日現在最新版は0.3.2です。最新のリリースについては https://github.com/takamatsu-kyoko/tslove-tools/releases を確認して読み替えてください。
+URLに含まれるX.X.Xはtslove-toolsのバージョン番号です。2020年6月5日現在最新版は0.3.2です。最新のリリースについては https://github.com/takamatsu-kyoko/tslove-tools/releases を確認して読み替えてください。(読み替えは2箇所あります)
 
 ![パッケージファイル](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/install-tool-04.png)
 
