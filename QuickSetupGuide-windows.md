@@ -131,7 +131,8 @@ https://python.org/downloads/release/python-383/ を開きます。ページを�
 **pip install https://github.com/takamatsu-kyoko/tslove-tools/releases/download/vX.X.X/tslove-tools-X.X.X.tar.gz** と入力します。(このままコピーしても動かないのでご注意ください。続きをお読みください)
 
 
-URLに含まれるX.X.Xはtslove-toolsのバージョン番号です。2020年6月24日現在最新版は0.3.3です。最新のリリースについては https://github.com/takamatsu-kyoko/tslove-tools/releases を確認して読み替えてください。(読み替えは2箇所あります)
+URLに含まれるX.X.Xはtslove-toolsのバージョン番号です。2020年7月26日現在最新版は0.4.0です。最新のリリースについては https://github.com/takamatsu-kyoko/tslove-tools/releases/latest を確認して読み替えてください。(読み替えは2箇所あります)
+
 
 ![パッケージファイル](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-win/install-tool-04.png)
 
@@ -191,6 +192,21 @@ pythonとツールのインストールや仮想環境の作成は一度行え�
     1. コマンドプロンプトで **diarydump -o Documents\tslove-diary** と入力
 
 tslove-tools の version 0.3.2 には再実行した際に一覧ファイル(index)を上書きしてしまうという不具合があります。支障がある場合は出力先のフォルダを退避(移動や名前の変更)してから実行してください。この不具合は 0.4.X以降で修正される予定です。
+
+### バージョンアップ
+
+ツールのバージョンアップは仮想環境を有効にした後で pip install を再度実行することで行います。
+
+1. コマンドプロンプトの起動
+    1. `Winキー` + `r` を押してファイル名を指定して実行を起動する
+    2. **cmd**と入力してOKボタンを押しコマンドプロンプトを起動する
+2. 仮想環境の有効化
+    1. コマンドプロンプトで **tslove-tools\Scripts\activate.bat** と入力
+3. 新しいバージョンをインストール
+    1. コマンドプロンプトで **pip install https://github.com/takamatsu-kyoko/tslove-tools/releases/download/vX.X.X/tslove-tools-X.X.X.tar.gz** と入力
+    - バージョン番号(X.X.X)の箇所は最新のバージョンに読み替えてください
+
+
 
 ### コマンドラインオプション等の詳細
 
