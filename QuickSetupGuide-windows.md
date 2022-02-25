@@ -20,7 +20,7 @@
 
 このドキュメントを含めtslove-toolsはMITライセンスのもとでリリースされています。[ライセンスファイル](https://github.com/takamatsu-kyoko/tslove-tools/blob/master/LICENSE)は配布物の中に同梱されています。
 
-MITライセンスの一般的な和訳は[こちら](https://ja.osdn.net/projects/opensource/wiki/licenses%2FMIT_license)にありますが、和訳とライセンスファイルの内容に差異がある場合はライセンスファイルの内容が優先されます。
+MITライセンスの一般的な和訳は[こちら](https://licenses.opensource.jp/MIT/MIT.html)にありますが、和訳とライセンスファイルの内容に差異がある場合はライセンスファイルの内容が優先されます。
 
 ## 1. windowsの種類(64bit版か32bit版)の確認
 
