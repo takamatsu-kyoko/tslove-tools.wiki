@@ -1,5 +1,3 @@
-**このドキュメントは作成途中です**
-
 # QuickSetupGuide - macOS
 
 このドキュメントでは macOS において pythonをインストールしてからツールを実行するまでの流れを示します。
@@ -26,9 +24,20 @@ MITライセンスの一般的な和訳は[こちら](https://licenses.opensourc
 ツールの実行やpythonのインストールはコマンドラインで行いますので、まずターミナルを起動します。
 
 1. Finderのメニューから`移動`→`アプリケーション`を選択してアプリケーションフォルダを開きます
+
+![Finderメニュー](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-macos/launch-shell-01.png)
+
 2. アプリケーションフォルダ内の`ユーティリティ`フォルダをダブルクリックして開きます
+
+![アプリケーションフォルダ](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-macos/launch-shell-02.png)
+
 3. ユーティリティフォルダ内の`ターミナル`をダブルクリックします
+
+![ユーティリティフォルダ](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-macos/launch-shell-03.png)
+
 4. ターミナルのウィンドウが開きます
+
+![ターミナルウィンドウ](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-macos/launch-shell-04.png)
 
 ## 2. Pythonのインストール
 
@@ -36,27 +45,41 @@ tslove-toolsの実行にはpythonのバージョン3系のものが必要です�
 
 ターミナルにて **python3 --version** と入力して`Enter`を押します。(以降「入力してEnterを押します」は「入力します」と表記します)
 
-入力するのは python ではなく python3 です。 末尾の３を付けずに python と入力した場合はバージョン2系のpythonを指定したことになります。後ほどもう一度 python3 と入力する箇所がありますのでご注意ください。
+入力するのは python ではなく python3 です。 末尾の３を付けずに python と入力した場合はバージョン2系のpythonを指定したことになりますのでご注意ください。
 
-この状態で Python 3.8.2 のように3から始まる番号が表示された場合はバージョン3系のPythonはインストールされています。以降の手順は飛ばして 3. 仮想環境の作成と有効化 へ進んでください。
+![python3 --version](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-macos/install-python-01.png)
 
-バージョン3系のPythonがインストールされていない場合次のようなウィンドウが開きます。インストールボタンをクリックしてインストールを開始します。
+入力後 Python 3.8.2 のように3から始まる番号が表示された場合はバージョン3系のPythonはインストールされています。以降の手順は飛ばして 3. 仮想環境の作成と有効化 へ進んでください。
 
-途中で使用許諾契約が表示された場合は内容を確認して継続する場合は同意するボタンをクリックしてインストールを継続します。
+バージョン3系のPythonがインストールされていない場合次のようなウィンドウが開きます。インストールボタンをクリックしてインストールを開始します。途中で使用許諾契約が表示された場合は内容を確認してインストールを継続する場合は同意するボタンをクリックします。
+
+![インストールの確認](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-macos/install-python-02.png)
 
 インストールが完了すると次のようなウィンドウが表示されるので完了ボタンをクリックしてウィンドウを閉じます。
 
+![インストールの完了](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-macos/install-python-03.png)
+
 再度ターミナルにて **python3 --version** と入力します。Python 3.8.2 のようなバージョンが表示されたらバージョン3系のPythonのインストールは完了です。
+
+![python3 --version(インストール後)](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-macos/install-python-04.png)
 
 ## 3. 仮想環境の作成と有効化
 
 ターミナルにて **python3 -m venv tslove-tools** と入力します。この操作でtslove-tools用の仮想環境が作成されます。(pythonではなくpython3です。ご注意ください)
 
+![python -m venv tslove-tools](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-macos/install-tool-01.png)
+
 つづいて **source tslove-tools/bin/activate** と入力します。この操作で仮想環境が有効化されます。
+
+![souce tslove-tools/bin/activate](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-macos/install-tool-02.png)
 
 仮想環境が有効になるとコマンド入力行の先頭に(tslove-tools)が追加されて表示されるようになります。
 
+![仮想環境が有効化された状態](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-macos/install-tool-03.png)
+
 つづいて pip のアップグレードを行います。**pip install --upgrade pip** と入力します。
+
+![pip install --upgrade pip](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-macos/install-tool-04.png)
 
 (pipとはpythonのプログラムをインストールするための仕組みです。本ドキュメント作成時点ではインストールされるpipのバージョンが古く以降に説明するtslove-toolsのインストールに支障があるためこのタイミングでアップグレードしておきます)
 
@@ -64,30 +87,43 @@ tslove-toolsの実行にはpythonのバージョン3系のものが必要です�
 
 **pip install https://github.com/takamatsu-kyoko/tslove-tools/releases/download/vX.X.X/tslove-tools-X.X.X.tar.gz** と入力します。(このままコピーしても動かないのでご注意ください。続きをお読みください)
 
+![pip install tslove-tools](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-macos/install-tool-05.png)
 
 URLに含まれるX.X.Xはtslove-toolsのバージョン番号です。2022年2月27日現在最新版は0.4.3です。最新のリリースについては https://github.com/takamatsu-kyoko/tslove-tools/releases/latest を確認して読み替えてください。(読み替えは2箇所あります)
 
-インストールが完了してこのまま作業を続ける場合は **rehash** と入力します。一度ターミナルを閉じて再度実行する場合は不要です。
+インストール自体は上記のpip install で完了しますが、このまま作業を続ける場合は **rehash** と入力します。一度ターミナルを閉じて再度実行する場合は不要です。
+
+![rehash](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-macos/install-tool-06.png)
 
 ## 5. diarydumpの実行
 
-diarydumpの実行の前に仮想環境が有効になっていること(コマンド入力行の先頭に(tslove-tools)が追加されている)を確認します。上記の手順から続けて実施している場合は有効になっています。それ以外の場合は 3. 仮想環境の作成と有効化 の有効化の部分(**source tslove-tools/bin/activate**と入力)を実施してください。
+ターミナルにて **diarydump -o Documents/tslove-diary** と入力します。Documents/tslove-diaryはファイルの出力先です。
 
-ターミナルにて **diarydump -o Documents/tslove-diary** と入力します。-o 指定している(Documents/tslove-diary)のはファイルの出力先です。
+![diarydump -o Documents/tslove-diary](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-macos/dump-diary-01.png)
 
 ツールを実行するとT's Love のユーザ名とパスワードを求められるので入力してください。
 
 パスワードはのぞき見防止のため入力した文字が表示されないようになっています。
 
+![ユーザ名とパスワードの入力](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-macos/dump-diary-02.png)
+
 ログインに成功すると日記のダウンロードが始まります。
+
+![diarydump実行中の様子](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-macos/dump-diary-03.png)
 
 サーバの負荷を考慮し日記のダウンロードは一定間隔を開けているので時間がかかりますが、終了すると done. と表示されます。
 
+![diarydump完了の様子](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-macos/dump-diary-04.png)
+
 ターミナルを終了するには **exit** と入力します。プロセスが完了しましたと表示されたらターミナルを終了します。
+
+![exit](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-macos/exit-shell-01.png)
 
 出力先に Documents/tslove-diary を指定していた場合、ダウンロードしたファイルは書類フォルダの中のtslove-diaryフォルダの中にあります。
 
-tslove-diaryフォルダの中の数字のファイルが日記のファイル index ファイルが一覧のファイルです。
+![tslove-diaryフォルダ](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-macos/dump-diary-05.png)
+
+tslove-diaryフォルダの中の数字.htmlのファイルが日記のファイルで index.html ファイルが一覧のファイルです。
 
 tslove-diaryフォルダの中にあるimagesフォルダの中に画像がダウンロードされています。
 
@@ -132,11 +168,21 @@ macOSの機能としてターミナルで動作するプログラムから書類
 
 ターミナルで動作するプログラムが最初に書類フォルダにアクセスしようとした際に以下のウィンドウが表示されます。その場合はOKボタンをクリックしてください。
 
-このウィンドウで許可しないをクリックした場合、以下の手順でターミナルからのアクセスを許可します。
+![アクセス許可を求めるウィンドウ](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-macos/allow-access-folder-01.png)
+
+以前に許可しないを選択していたなどでこのウィンドウが表示されなかった場合は以下の手順でターミナルからのアクセスを許可します。
 
 1. `リンゴマーク`→`システム環境設定`を選択してシステム環境設定を開きます
+
+![リンゴマーク](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-macos/allow-access-folder-02.png)
+
 2. `セキュリティとプライバシー`を選択します
+
+![システム環境設定](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-macos/allow-access-folder-03.png)
+
 3. `プライバシー`タグを選択して左側のリストから`ファイルとフォルダ`を選択します
 4. 下のアプリケーションにファイルとフォルダのアクセスを許可。の中からターミナルの下にある "書類"フォルダ の前あるチェックボックスをチェックします
+
+![セキュリティとプライバシー](https://github.com/takamatsu-kyoko/tslove-tools/blob/images/quicksetupguide-macos/allow-access-folder-04.png)
 
 
