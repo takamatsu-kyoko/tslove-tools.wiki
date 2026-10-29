@@ -1,4 +1,4 @@
-# QuickSetupGuide - windows
+# このドキュメントは非推奨です
 
 >[!CAUTION]
 > このドキュメントは内容が古くなったため非推奨です。
